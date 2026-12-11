@@ -1,0 +1,42 @@
+<!DOCTYPE html><html lang="de"><head><meta charset="utf-8">
+<meta name="ad.size" content="width=728,height=90">
+<title>Purazell schwarzkuemmel_kalt 728x90</title>
+<script>var clickTag = "https://purazell.de/bio-schwarzkuemmeloel-100-ml";</script>
+<style>
+@font-face{font-family:m;src:url(mont500.woff2) format("woff2");font-weight:500}
+@font-face{font-family:m;src:url(mont800.woff2) format("woff2");font-weight:800}
+html,body{margin:0;padding:0}
+#ad{position:relative;width:728px;height:90px;overflow:hidden;background:linear-gradient(135deg,#f7f6f3 0%,#e9e7e2 100%);cursor:pointer;font-family:m,Arial,sans-serif;box-sizing:border-box;border:1px solid rgba(0,0,0,.12)}
+#ad img{display:block}
+
+@keyframes fadeUp{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+@keyframes inR{from{opacity:0;transform:translateX(70%) rotate(25deg)}to{opacity:1;transform:none}}
+@keyframes inL{from{opacity:0;transform:translateX(-50%)}to{opacity:1;transform:none}}
+@keyframes rise{from{opacity:0;transform:translateY(30%)}to{opacity:1;transform:none}}
+@keyframes pop{0%{opacity:0;transform:scale(.3) rotate(var(--r,0deg))}70%{opacity:1;transform:scale(1.08) rotate(var(--r,0deg))}100%{opacity:1;transform:scale(1) rotate(var(--r,0deg))}}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.07)}}
+.a{position:absolute;opacity:0}
+.play .a{animation-duration:.7s;animation-fill-mode:both;animation-timing-function:cubic-bezier(.2,.8,.2,1)}
+.play .fadeUp{animation-name:fadeUp}.play .fadeIn{animation-name:fadeIn}.play .inR{animation-name:inR}
+.play .inL{animation-name:inL}.play .rise{animation-name:rise}.play .pop{animation-name:pop}
+.play .cta{animation:pop .6s both,pulse 1.4s 4.2s 2 ease-in-out}
+#ad.out .a{transition:opacity .4s;opacity:0!important;animation:none}
+
+</style></head><body>
+<a href="javascript:void(window.open(window.clickTag))" style="display:block;text-decoration:none">
+<div id="ad">
+<img class="a fadeIn" src="logo.png" style="left:13px;top:14px;width:125px;height:63px;animation-delay:0.10s">
+<img class="a inR" src="loeffel.png" style="left:465px;bottom:2px;width:77px;height:77px;animation-delay:1.70s">
+<img class="a inL" src="schwarzkuemmeloel.png" style="left:515px;bottom:2px;width:20px;height:85px;animation-delay:1.20s">
+<div class="a fadeUp" style="left:170px;top:22px;white-space:nowrap;font:800 21px/1.08 m;color:#2b2b2b;text-transform:uppercase;;animation-delay:0.75s">Unter 30 °C</div>
+<div class="a fadeUp" style="left:170px;top:45px;white-space:nowrap;font:800 21px/1.08 m;color:#2b2b2b;text-transform:uppercase;;animation-delay:0.75s">kaltgepresst</div>
+<div class="a cta" style="right:14px;top:24px;width:153px;height:43px;background:#72B53E;color:#ffffff;border-radius:999px;display:flex;align-items:center;justify-content:center;font:800 16px/1 m;box-shadow:0 2px 6px rgba(0,0,0,.18);opacity:1;animation-delay:3.00s">Jetzt probieren</div>
+</div></a>
+<script>
+(function(){var ad=document.getElementById('ad'),n=0;
+function run(){ad.classList.remove('out');ad.classList.remove('play');void ad.offsetWidth;ad.classList.add('play');n++;
+ if(n<2){setTimeout(function(){ad.classList.add('out');setTimeout(run,450)},9000);}}
+var go=false;function start(){if(!go){go=true;run()}}
+if(document.fonts&&document.fonts.ready){document.fonts.ready.then(start)}setTimeout(start,600);})();
+</script></body></html>

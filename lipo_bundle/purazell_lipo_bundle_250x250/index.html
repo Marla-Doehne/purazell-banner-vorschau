@@ -1,0 +1,44 @@
+<!DOCTYPE html><html lang="de"><head><meta charset="utf-8">
+<meta name="ad.size" content="width=250,height=250">
+<title>Purazell lipo_bundle 250x250</title>
+<script>var clickTag = "https://purazell.de/liposomales-5er-bundle-mit-glutathion-elite-opc-1-vitamin-c-gratis";</script>
+<style>
+@font-face{font-family:m;src:url(mont500.woff2) format("woff2");font-weight:500}
+@font-face{font-family:m;src:url(mont800.woff2) format("woff2");font-weight:800}
+html,body{margin:0;padding:0}
+#ad{position:relative;width:250px;height:250px;overflow:hidden;background:#ffffff;cursor:pointer;font-family:m,Arial,sans-serif;box-sizing:border-box;border:1px solid rgba(0,0,0,.12)}
+#ad img{display:block}
+
+@keyframes fadeUp{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+@keyframes inR{from{opacity:0;transform:translateX(70%) rotate(25deg)}to{opacity:1;transform:none}}
+@keyframes inL{from{opacity:0;transform:translateX(-50%)}to{opacity:1;transform:none}}
+@keyframes rise{from{opacity:0;transform:translateY(30%)}to{opacity:1;transform:none}}
+@keyframes pop{0%{opacity:0;transform:scale(.3) rotate(var(--r,0deg))}70%{opacity:1;transform:scale(1.08) rotate(var(--r,0deg))}100%{opacity:1;transform:scale(1) rotate(var(--r,0deg))}}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.07)}}
+.a{position:absolute;opacity:0}
+.play .a{animation-duration:.7s;animation-fill-mode:both;animation-timing-function:cubic-bezier(.2,.8,.2,1)}
+.play .fadeUp{animation-name:fadeUp}.play .fadeIn{animation-name:fadeIn}.play .inR{animation-name:inR}
+.play .inL{animation-name:inL}.play .rise{animation-name:rise}.play .pop{animation-name:pop}
+.play .cta{animation:pop .6s both,pulse 1.4s 4.2s 2 ease-in-out}
+#ad.out .a{transition:opacity .4s;opacity:0!important;animation:none}
+
+</style></head><body>
+<a href="javascript:void(window.open(window.clickTag))" style="display:block;text-decoration:none">
+<div id="ad">
+<div style="position:absolute;left:-25%;width:150%;bottom:-76px;height:138px;border-radius:50% 50% 0 0;background:#72B53E"></div>
+<img class="a fadeIn" src="logo.png" style="left:14px;top:11px;width:72px;height:36px;animation-delay:0.10s">
+<img class="a rise" src="lipo-bundle.png" style="left:130px;bottom:12px;width:112px;height:55px;animation-delay:1.20s">
+<div class="a fadeUp" style="left:14px;top:62px;width:130px;text-align:left;white-space:nowrap;font:800 32px/1.05 m;color:#72B53E;;animation-delay:0.65s">21,90 €</div>
+<div class="a fadeUp" style="left:14px;top:96px;width:130px;text-align:left;white-space:nowrap;font:800 32px/1.05 m;color:#72B53E;;animation-delay:0.87s">sparen!</div>
+<div class="a fadeUp" style="left:14px;top:138px;width:130px;text-align:left;font:500 13px/1.3 m;color:#2b2b2b;animation-delay:1.30s">Liposomales 5er<br>Bundle</div>
+<div class="a pop" style="right:15px;top:15px;width:90px;height:90px;border-radius:50%;background:#e2231a;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;--r:-8deg;transform:rotate(-8deg);box-shadow:0 2px 6px rgba(0,0,0,.2);animation-delay:2.30s"><div style="font:800 22px/1 m">+1</div><div style="font:800 14px/1.15 m">Flasche</div><div style="font:800 14px/1.1 m;text-transform:uppercase">gratis</div></div>
+<div class="a cta" style="left:14px;top:206px;width:131px;height:30px;background:#111111;color:#ffffff;border-radius:999px;display:flex;align-items:center;justify-content:center;font:800 13px/1 m;box-shadow:0 2px 6px rgba(0,0,0,.18);opacity:1;animation-delay:3.00s">Mehr erfahren</div>
+</div></a>
+<script>
+(function(){var ad=document.getElementById('ad'),n=0;
+function run(){ad.classList.remove('out');ad.classList.remove('play');void ad.offsetWidth;ad.classList.add('play');n++;
+ if(n<2){setTimeout(function(){ad.classList.add('out');setTimeout(run,450)},9000);}}
+var go=false;function start(){if(!go){go=true;run()}}
+if(document.fonts&&document.fonts.ready){document.fonts.ready.then(start)}setTimeout(start,600);})();
+</script></body></html>

@@ -1,0 +1,39 @@
+<!DOCTYPE html><html lang="de"><head><meta charset="utf-8">
+<meta name="ad.size" content="width=320,height=50">
+<title>Purazell eisen 320x50</title>
+<script>var clickTag = "https://purazell.de/liposomales-eisen";</script>
+<style>
+@font-face{font-family:m;src:url(mont500.woff2) format("woff2");font-weight:500}
+@font-face{font-family:m;src:url(mont800.woff2) format("woff2");font-weight:800}
+html,body{margin:0;padding:0}
+#ad{position:relative;width:320px;height:50px;overflow:hidden;background:linear-gradient(160deg,#9a1e24 0%,#6d1217 60%,#4a0b0f 100%);cursor:pointer;font-family:m,Arial,sans-serif;box-sizing:border-box;border:1px solid rgba(0,0,0,.12)}
+#ad img{display:block}
+
+@keyframes fadeUp{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+@keyframes inR{from{opacity:0;transform:translateX(70%) rotate(25deg)}to{opacity:1;transform:none}}
+@keyframes inL{from{opacity:0;transform:translateX(-50%)}to{opacity:1;transform:none}}
+@keyframes rise{from{opacity:0;transform:translateY(30%)}to{opacity:1;transform:none}}
+@keyframes pop{0%{opacity:0;transform:scale(.3) rotate(var(--r,0deg))}70%{opacity:1;transform:scale(1.08) rotate(var(--r,0deg))}100%{opacity:1;transform:scale(1) rotate(var(--r,0deg))}}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.07)}}
+.a{position:absolute;opacity:0}
+.play .a{animation-duration:.7s;animation-fill-mode:both;animation-timing-function:cubic-bezier(.2,.8,.2,1)}
+.play .fadeUp{animation-name:fadeUp}.play .fadeIn{animation-name:fadeIn}.play .inR{animation-name:inR}
+.play .inL{animation-name:inL}.play .rise{animation-name:rise}.play .pop{animation-name:pop}
+.play .cta{animation:pop .6s both,pulse 1.4s 4.2s 2 ease-in-out}
+#ad.out .a{transition:opacity .4s;opacity:0!important;animation:none}
+
+</style></head><body>
+<a href="javascript:void(window.open(window.clickTag))" style="display:block;text-decoration:none">
+<div id="ad">
+<div class="a fadeIn" style="left:7px;top:10px;background:#fff;padding:3px 6px;border-radius:6px;animation-delay:0.10s"><img src="logo.png" width="48" height="24" style="display:block"></div>
+<div class="a fadeUp" style="left:79px;top:20px;white-space:nowrap;font:800 10px/1.08 m;color:#ffffff;;animation-delay:0.75s">Keine Zeit für Müdigkeit?</div>
+<div class="a cta" style="right:8px;top:10px;width:87px;height:31px;background:#ffffff;color:#8e1b1f;border-radius:999px;display:flex;align-items:center;justify-content:center;font:800 9px/1 m;box-shadow:0 2px 6px rgba(0,0,0,.18);opacity:1;animation-delay:3.00s">Jetzt entdecken</div>
+</div></a>
+<script>
+(function(){var ad=document.getElementById('ad'),n=0;
+function run(){ad.classList.remove('out');ad.classList.remove('play');void ad.offsetWidth;ad.classList.add('play');n++;
+ if(n<2){setTimeout(function(){ad.classList.add('out');setTimeout(run,450)},9000);}}
+var go=false;function start(){if(!go){go=true;run()}}
+if(document.fonts&&document.fonts.ready){document.fonts.ready.then(start)}setTimeout(start,600);})();
+</script></body></html>

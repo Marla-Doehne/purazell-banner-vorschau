@@ -1,0 +1,44 @@
+<!DOCTYPE html><html lang="de"><head><meta charset="utf-8">
+<meta name="ad.size" content="width=160,height=600">
+<title>Purazell algenoel 160x600</title>
+<script>var clickTag = "https://purazell.de/omega-3-algenoel";</script>
+<style>
+@font-face{font-family:m;src:url(mont500.woff2) format("woff2");font-weight:500}
+@font-face{font-family:m;src:url(mont800.woff2) format("woff2");font-weight:800}
+html,body{margin:0;padding:0}
+#ad{position:relative;width:160px;height:600px;overflow:hidden;background:linear-gradient(160deg,#13706a 0%,#0b4a46 55%,#08332f 100%);cursor:pointer;font-family:m,Arial,sans-serif;box-sizing:border-box;border:1px solid rgba(0,0,0,.12)}
+#ad img{display:block}
+
+@keyframes fadeUp{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+@keyframes inR{from{opacity:0;transform:translateX(70%) rotate(25deg)}to{opacity:1;transform:none}}
+@keyframes inL{from{opacity:0;transform:translateX(-50%)}to{opacity:1;transform:none}}
+@keyframes rise{from{opacity:0;transform:translateY(30%)}to{opacity:1;transform:none}}
+@keyframes pop{0%{opacity:0;transform:scale(.3) rotate(var(--r,0deg))}70%{opacity:1;transform:scale(1.08) rotate(var(--r,0deg))}100%{opacity:1;transform:scale(1) rotate(var(--r,0deg))}}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.07)}}
+.a{position:absolute;opacity:0}
+.play .a{animation-duration:.7s;animation-fill-mode:both;animation-timing-function:cubic-bezier(.2,.8,.2,1)}
+.play .fadeUp{animation-name:fadeUp}.play .fadeIn{animation-name:fadeIn}.play .inR{animation-name:inR}
+.play .inL{animation-name:inL}.play .rise{animation-name:rise}.play .pop{animation-name:pop}
+.play .cta{animation:pop .6s both,pulse 1.4s 4.2s 2 ease-in-out}
+#ad.out .a{transition:opacity .4s;opacity:0!important;animation:none}
+
+</style></head><body>
+<a href="javascript:void(window.open(window.clickTag))" style="display:block;text-decoration:none">
+<div id="ad">
+<div class="a fadeIn" style="left:40px;top:21px;background:#fff;padding:5px 10px;border-radius:10px;animation-delay:0.10s"><img src="logo.png" width="80" height="40" style="display:block"></div>
+<img class="a inR" src="orange.png" style="left:66px;bottom:33px;width:116px;height:101px;animation-delay:1.70s">
+<img class="a rise" src="omega-3-algenoel.png" style="left:32px;bottom:-9px;width:96px;height:184px;animation-delay:1.20s">
+<div class="a fadeUp" style="left:12px;top:120px;width:136px;text-align:center;font:500 14px/1.15 m;color:#ffffff;;animation-delay:0.35s">Algenöl</div>
+<div class="a fadeUp" style="left:12px;top:139px;width:136px;text-align:center;white-space:nowrap;font:800 24px/1.05 m;color:#ffffff;;animation-delay:0.65s">Jetzt</div>
+<div class="a fadeUp" style="left:12px;top:164px;width:136px;text-align:center;white-space:nowrap;font:800 24px/1.05 m;color:#ffffff;;animation-delay:0.87s">probieren!</div>
+<div class="a pop" style="left:17px;bottom:162px;--r:-9deg;transform:rotate(-9deg);background:#ffffff;padding:3px 7px;box-shadow:0 2px 6px rgba(0,0,0,.22);animation-delay:2.50s"><div style="font:500 8px/1.1 m;color:#666;text-transform:uppercase;letter-spacing:.4px">Leckerer</div><div style="font:800 9px/1.1 m;color:#f28c1c;text-transform:uppercase;white-space:nowrap">Orangengeschmack</div></div>
+<div class="a cta" style="left:16px;top:207px;width:128px;height:41px;background:#f28c1c;color:#ffffff;border-radius:999px;display:flex;align-items:center;justify-content:center;font:800 14px/1 m;box-shadow:0 2px 6px rgba(0,0,0,.18);opacity:1;animation-delay:3.00s">Mehr erfahren</div>
+</div></a>
+<script>
+(function(){var ad=document.getElementById('ad'),n=0;
+function run(){ad.classList.remove('out');ad.classList.remove('play');void ad.offsetWidth;ad.classList.add('play');n++;
+ if(n<2){setTimeout(function(){ad.classList.add('out');setTimeout(run,450)},9000);}}
+var go=false;function start(){if(!go){go=true;run()}}
+if(document.fonts&&document.fonts.ready){document.fonts.ready.then(start)}setTimeout(start,600);})();
+</script></body></html>
